@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/xander-logo-for-dark-mode.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/xander-logo-for-light-mode.png">
-  <img alt="Xander" src="./assets/xander-logo-for-light-mode.png" width="360">
-</picture>
+<p align="center">
+  <img src="./assets/pixel/header.gif" width="100%" alt="Xander in 3D pixels, morphing into Rukkan the cat, music, video games and retro sci-fi">
+</p>
 
 <p>
   Building Kouri (a multi-agent chatbot platform), Tether (Bluetooth-linked Flask services),
@@ -11,30 +9,97 @@
   Check out my <a href="https://github.com/TadeyRuk?tab=repositories">repositories</a> for more.
 </p>
 
-<img align="left" width="47.5%" src="./metrics_left.svg" alt="Metrics left" />
-<img align="right" width="47.5%" src="./metrics_right.svg" alt="Metrics right" />
-
-<br clear="both">
-
 ## Projects
 
-<table width="100%">
+<!-- One table per row: GitHub stripes every second row of a table with a lighter background. -->
+<table>
 <tr>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Kouri-Public"><img src="./assets/logos/kouri.png" width="120" alt="Kouri"><br>Kouri</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Achievo"><img src="./assets/logos/achievo.png" width="120" alt="Achievo"><br>Achievo</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Beans"><img src="./assets/logos/beans.png" width="120" alt="Beans"><br>Beans</a></td>
-</tr>
-<tr>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/eGov"><img src="./assets/logos/egov.png" width="200" alt="eGov"><br>eGov</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Flux"><img src="./assets/logos/flux.svg" width="120" alt="Flux"><br>Flux</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Eclipse"><img src="https://opengraph.githubassets.com/1/TadeyRuk/Eclipse" width="200" alt="Eclipse"><br>Eclipse</a></td>
-</tr>
-<tr>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Tether"><img src="https://opengraph.githubassets.com/1/TadeyRuk/Tether" width="200" alt="Tether"><br>Tether</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Arbiter"><img src="https://opengraph.githubassets.com/1/TadeyRuk/Arbiter" width="200" alt="Arbiter"><br>Arbiter</a></td>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/Bud2"><img src="https://opengraph.githubassets.com/1/TadeyRuk/Bud2" width="200" alt="Bud2"><br>Bud2</a></td>
-</tr>
-<tr>
-<td align="center" width="280"><a href="https://github.com/TadeyRuk/heatmap--nasa-space--apps"><img src="https://opengraph.githubassets.com/1/TadeyRuk/heatmap--nasa-space--apps" width="200" alt="NASA Heatmap"><br>NASA Heatmap</a></td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Kouri-Public"><img src="./assets/pixel/kouri.gif" width="360" alt="Kouri in pixels: photos, documents, inbox, monitoring, agents, GitHub"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Kouri-Public">Kouri</a></b> · Private AI
+  <br>Local AI across your phone and computer: photos, files, inbox, your PC, agents and GitHub.
+</td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Tinig-Turo-App"><img src="./assets/pixel/tinig-turo.gif" width="360" alt="Tinig-Turo in pixels: listen, locate, alert"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Tinig-Turo-App">Tinig-Turo</a></b> · Accessibility
+  <br>Shows Deaf and hard-of-hearing people what a sound is and where it comes from.
+</td>
 </tr>
 </table>
+
+<table>
+<tr>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Achievo"><img src="./assets/pixel/achievo.gif" width="360" alt="Achievo in pixels: submit, review, reward"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Achievo">Achievo</a></b> · Web3 + AI
+  <br>Rewards student activities with testnet XLM after AI agents review them.
+</td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Homestead"><img src="./assets/pixel/homestead.gif" width="360" alt="Homestead in pixels: NASA logo, build, fly, go home"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Homestead">Homestead</a></b> · Game / Space
+  <br>Co-op browser game for NASA Space Apps 2026: build a spaceship, fly it together, land and finish the job.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="360">
+  <img src="./assets/pixel/waffles.gif" width="360" alt="Waffles in pixels: map, cards, waffle">
+  <br><b>Waffles</b> · iOS / Private AI (private)
+  <br>A private iOS app for two: photos become dates on a map and a model on your own computer writes the cards.
+</td>
+<td valign="top" width="360">
+  <a href="https://fit-cs-expo.vercel.app"><img src="./assets/pixel/cs-expo.gif" width="360" alt="CS Expo 2026 in pixels: explore, register, celebrate"></a>
+  <br><b><a href="https://fit-cs-expo.vercel.app">CS Expo 2026</a></b> · Web / Event Platform
+  <br>Website for FEU Tech’s CS capstone showcase: a flight through the Neostalgia city, schedule and passes.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/arsenal"><img src="./assets/pixel/arsenal.gif" width="360" alt="Arsenal in pixels: watch, pick, decide"></a>
+  <br><b><a href="https://github.com/TadeyRuk/arsenal">Arsenal</a></b> · Desktop / AI Agents
+  <br>A macOS desktop pet that watches your coding agents and lets you approve them from a wheel.
+</td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Eclipse"><img src="./assets/pixel/eclipse.gif" width="360" alt="Eclipse in pixels: fund, split, claim"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Eclipse">Eclipse</a></b> · Web3 / Privacy
+  <br>Private payroll on Midnight: a zero-knowledge proof shows hidden amounts add up to the deposit.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Bud2"><img src="./assets/pixel/bud.gif" width="360" alt="Bud in pixels: report, map, reunite"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Bud2">Bud</a></b> · Community
+  <br>Neighbors pin sightings on a live map to reunite lost pets with their owners.
+</td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Arbiter"><img src="./assets/pixel/arbiter.gif" width="360" alt="Arbiter in pixels: triage, debate, verdict"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Arbiter">Arbiter</a></b> · AI / Security
+  <br>Two agents argue each security alert, then a judge gives a verdict with sources.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Flux"><img src="./assets/pixel/flux.gif" width="360" alt="Flux in pixels: thermals, fan curve, graphics"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Flux">Flux</a></b> · Systems / Hardware
+  <br>Fan curves, power profiles and GPU modes for ASUS laptops on Linux.
+</td>
+<td valign="top" width="360">
+  <a href="https://github.com/TadeyRuk/Tether"><img src="./assets/pixel/tether.gif" width="360" alt="Tether in pixels: pair, lock, return"></a>
+  <br><b><a href="https://github.com/TadeyRuk/Tether">Tether</a></b> · Systems / Security
+  <br>Your phone is the key: walk away and Ubuntu locks, come back and approve the unlock.
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/TadeyRuk?tab=repositories">More repositories →</a></p>
