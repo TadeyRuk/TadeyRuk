@@ -3,9 +3,7 @@
 </p>
 
 <p>
-  Building Kouri (a multi-agent chatbot platform), Tether (Bluetooth-linked Flask services),
-  and VisionX (real-time face recognition with InsightFace/CUDA) — mostly Python and
-  React/TypeScript, with some C++/Qt on the side for desktop tooling.
+  Just staying curious everyday.
   Check out my <a href="https://github.com/TadeyRuk?tab=repositories">repositories</a> for more.
 </p>
 
